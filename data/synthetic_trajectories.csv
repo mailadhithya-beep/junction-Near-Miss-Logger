@@ -1,0 +1,156 @@
+time_s,clock_time,track_id,road_user,x_m,y_m,vx_mps,vy_mps,movement,scenario
+0.0,08:12:00,bike_01,two-wheeler,0.40,-16.00,0.00,8.00,northbound through,dangerous crossing
+0.0,08:12:00,car_01,car,-18.00,0.00,9.00,0.00,eastbound through,dangerous crossing
+0.5,08:12:00,bike_01,two-wheeler,0.40,-12.00,0.00,8.00,northbound through,dangerous crossing
+0.5,08:12:00,car_01,car,-13.50,0.00,9.00,0.00,eastbound through,dangerous crossing
+1.0,08:12:00,bike_01,two-wheeler,0.40,-8.00,0.00,8.00,northbound through,dangerous crossing
+1.0,08:12:00,car_01,car,-9.00,0.00,9.00,0.00,eastbound through,dangerous crossing
+1.5,08:12:00,bike_01,two-wheeler,0.40,-4.00,0.00,8.00,northbound through,dangerous crossing
+1.5,08:12:00,car_01,car,-4.50,0.00,9.00,0.00,eastbound through,dangerous crossing
+2.0,08:12:00,bike_01,two-wheeler,0.40,0.00,0.00,8.00,northbound through,dangerous crossing
+2.0,08:12:00,car_01,car,0.00,0.00,9.00,0.00,eastbound through,dangerous crossing
+2.5,08:12:00,bike_01,two-wheeler,0.40,4.00,0.00,8.00,northbound through,dangerous crossing
+2.5,08:12:00,car_01,car,4.50,0.00,9.00,0.00,eastbound through,dangerous crossing
+3.0,08:12:00,bike_01,two-wheeler,0.40,8.00,0.00,8.00,northbound through,dangerous crossing
+3.0,08:12:00,car_01,car,9.00,0.00,9.00,0.00,eastbound through,dangerous crossing
+3.5,08:12:00,bike_01,two-wheeler,0.40,12.00,0.00,8.00,northbound through,dangerous crossing
+3.5,08:12:00,car_01,car,13.50,0.00,9.00,0.00,eastbound through,dangerous crossing
+4.0,08:12:00,bike_01,two-wheeler,0.40,16.00,0.00,8.00,northbound through,dangerous crossing
+4.0,08:12:00,car_01,car,18.00,0.00,9.00,0.00,eastbound through,dangerous crossing
+4.5,08:12:00,bike_01,two-wheeler,0.40,20.00,0.00,8.00,northbound through,dangerous crossing
+4.5,08:12:00,car_01,car,22.50,0.00,9.00,0.00,eastbound through,dangerous crossing
+100.0,08:47:00,bus_01,bus,18.00,2.50,-7.00,0.00,westbound through,pedestrian crossing conflict
+100.0,08:47:00,ped_01,pedestrian,1.00,-1.00,0.00,1.40,pedestrian crossing,pedestrian crossing conflict
+100.5,08:47:00,bus_01,bus,14.50,2.50,-7.00,0.00,westbound through,pedestrian crossing conflict
+100.5,08:47:00,ped_01,pedestrian,1.00,-0.30,0.00,1.40,pedestrian crossing,pedestrian crossing conflict
+101.0,08:47:00,bus_01,bus,11.00,2.50,-7.00,0.00,westbound through,pedestrian crossing conflict
+101.0,08:47:00,ped_01,pedestrian,1.00,0.40,0.00,1.40,pedestrian crossing,pedestrian crossing conflict
+101.5,08:47:00,bus_01,bus,7.50,2.50,-7.00,0.00,westbound through,pedestrian crossing conflict
+101.5,08:47:00,ped_01,pedestrian,1.00,1.10,0.00,1.40,pedestrian crossing,pedestrian crossing conflict
+102.0,08:47:00,bus_01,bus,4.00,2.50,-7.00,0.00,westbound through,pedestrian crossing conflict
+102.0,08:47:00,ped_01,pedestrian,1.00,1.80,0.00,1.40,pedestrian crossing,pedestrian crossing conflict
+102.5,08:47:00,bus_01,bus,0.50,2.50,-7.00,0.00,westbound through,pedestrian crossing conflict
+102.5,08:47:00,ped_01,pedestrian,1.00,2.50,0.00,1.40,pedestrian crossing,pedestrian crossing conflict
+103.0,08:47:00,bus_01,bus,-3.00,2.50,-7.00,0.00,westbound through,pedestrian crossing conflict
+103.0,08:47:00,ped_01,pedestrian,1.00,3.20,0.00,1.40,pedestrian crossing,pedestrian crossing conflict
+103.5,08:47:00,bus_01,bus,-6.50,2.50,-7.00,0.00,westbound through,pedestrian crossing conflict
+103.5,08:47:00,ped_01,pedestrian,1.00,3.90,0.00,1.40,pedestrian crossing,pedestrian crossing conflict
+104.0,08:47:00,bus_01,bus,-10.00,2.50,-7.00,0.00,westbound through,pedestrian crossing conflict
+104.0,08:47:00,ped_01,pedestrian,1.00,4.60,0.00,1.40,pedestrian crossing,pedestrian crossing conflict
+104.5,08:47:00,bus_01,bus,-13.50,2.50,-7.00,0.00,westbound through,pedestrian crossing conflict
+104.5,08:47:00,ped_01,pedestrian,1.00,5.30,0.00,1.40,pedestrian crossing,pedestrian crossing conflict
+105.0,08:47:00,bus_01,bus,-17.00,2.50,-7.00,0.00,westbound through,pedestrian crossing conflict
+105.0,08:47:00,ped_01,pedestrian,1.00,6.00,0.00,1.40,pedestrian crossing,pedestrian crossing conflict
+105.5,08:47:00,ped_01,pedestrian,1.00,6.70,0.00,1.40,pedestrian crossing,pedestrian crossing conflict
+106.0,08:47:00,ped_01,pedestrian,1.00,7.40,0.00,1.40,pedestrian crossing,pedestrian crossing conflict
+200.0,12:20:00,car_02,car,-20.00,-4.00,8.00,0.00,eastbound through,parallel movement
+200.0,12:20:00,car_03,car,-6.00,-4.00,8.00,0.00,eastbound through,parallel movement
+200.5,12:20:00,car_02,car,-16.00,-4.00,8.00,0.00,eastbound through,parallel movement
+200.5,12:20:00,car_03,car,-2.00,-4.00,8.00,0.00,eastbound through,parallel movement
+201.0,12:20:00,car_02,car,-12.00,-4.00,8.00,0.00,eastbound through,parallel movement
+201.0,12:20:00,car_03,car,2.00,-4.00,8.00,0.00,eastbound through,parallel movement
+201.5,12:20:00,car_02,car,-8.00,-4.00,8.00,0.00,eastbound through,parallel movement
+201.5,12:20:00,car_03,car,6.00,-4.00,8.00,0.00,eastbound through,parallel movement
+202.0,12:20:00,car_02,car,-4.00,-4.00,8.00,0.00,eastbound through,parallel movement
+202.0,12:20:00,car_03,car,10.00,-4.00,8.00,0.00,eastbound through,parallel movement
+202.5,12:20:00,car_02,car,0.00,-4.00,8.00,0.00,eastbound through,parallel movement
+202.5,12:20:00,car_03,car,14.00,-4.00,8.00,0.00,eastbound through,parallel movement
+203.0,12:20:00,car_02,car,4.00,-4.00,8.00,0.00,eastbound through,parallel movement
+203.0,12:20:00,car_03,car,18.00,-4.00,8.00,0.00,eastbound through,parallel movement
+203.5,12:20:00,car_02,car,8.00,-4.00,8.00,0.00,eastbound through,parallel movement
+203.5,12:20:00,car_03,car,22.00,-4.00,8.00,0.00,eastbound through,parallel movement
+204.0,12:20:00,car_02,car,12.00,-4.00,8.00,0.00,eastbound through,parallel movement
+204.0,12:20:00,car_03,car,26.00,-4.00,8.00,0.00,eastbound through,parallel movement
+204.5,12:20:00,car_02,car,16.00,-4.00,8.00,0.00,eastbound through,parallel movement
+204.5,12:20:00,car_03,car,30.00,-4.00,8.00,0.00,eastbound through,parallel movement
+205.0,12:20:00,car_02,car,20.00,-4.00,8.00,0.00,eastbound through,parallel movement
+205.0,12:20:00,car_03,car,34.00,-4.00,8.00,0.00,eastbound through,parallel movement
+300.0,18:05:00,auto_01,auto-rickshaw,-14.00,1.50,6.50,-1.20,right turn,turning conflict
+300.0,18:05:00,bike_02,two-wheeler,16.00,-0.50,-8.50,0.00,westbound through,turning conflict
+300.5,18:05:00,auto_01,auto-rickshaw,-10.75,0.90,6.50,-1.20,right turn,turning conflict
+300.5,18:05:00,bike_02,two-wheeler,11.75,-0.50,-8.50,0.00,westbound through,turning conflict
+301.0,18:05:00,auto_01,auto-rickshaw,-7.50,0.30,6.50,-1.20,right turn,turning conflict
+301.0,18:05:00,bike_02,two-wheeler,7.50,-0.50,-8.50,0.00,westbound through,turning conflict
+301.5,18:05:00,auto_01,auto-rickshaw,-4.25,-0.30,6.50,-1.20,right turn,turning conflict
+301.5,18:05:00,bike_02,two-wheeler,3.25,-0.50,-8.50,0.00,westbound through,turning conflict
+302.0,18:05:00,auto_01,auto-rickshaw,-1.00,-0.90,6.50,-1.20,right turn,turning conflict
+302.0,18:05:00,bike_02,two-wheeler,-1.00,-0.50,-8.50,0.00,westbound through,turning conflict
+302.5,18:05:00,auto_01,auto-rickshaw,2.25,-1.50,6.50,-1.20,right turn,turning conflict
+302.5,18:05:00,bike_02,two-wheeler,-5.25,-0.50,-8.50,0.00,westbound through,turning conflict
+303.0,18:05:00,auto_01,auto-rickshaw,5.50,-2.10,6.50,-1.20,right turn,turning conflict
+303.0,18:05:00,bike_02,two-wheeler,-9.50,-0.50,-8.50,0.00,westbound through,turning conflict
+303.5,18:05:00,auto_01,auto-rickshaw,8.75,-2.70,6.50,-1.20,right turn,turning conflict
+303.5,18:05:00,bike_02,two-wheeler,-13.75,-0.50,-8.50,0.00,westbound through,turning conflict
+304.0,18:05:00,auto_01,auto-rickshaw,12.00,-3.30,6.50,-1.20,right turn,turning conflict
+304.0,18:05:00,bike_02,two-wheeler,-18.00,-0.50,-8.50,0.00,westbound through,turning conflict
+304.5,18:05:00,auto_01,auto-rickshaw,15.25,-3.90,6.50,-1.20,right turn,turning conflict
+304.5,18:05:00,bike_02,two-wheeler,-22.25,-0.50,-8.50,0.00,westbound through,turning conflict
+305.0,18:05:00,auto_01,auto-rickshaw,18.50,-4.50,6.50,-1.20,right turn,turning conflict
+400.0,18:40:00,car_04,car,-2.50,18.00,0.00,-8.00,southbound through,pedestrian crossing conflict
+400.0,18:40:00,ped_02,pedestrian,-6.00,0.80,1.50,0.00,pedestrian crossing,pedestrian crossing conflict
+400.5,18:40:00,car_04,car,-2.50,14.00,0.00,-8.00,southbound through,pedestrian crossing conflict
+400.5,18:40:00,ped_02,pedestrian,-5.25,0.80,1.50,0.00,pedestrian crossing,pedestrian crossing conflict
+401.0,18:40:00,car_04,car,-2.50,10.00,0.00,-8.00,southbound through,pedestrian crossing conflict
+401.0,18:40:00,ped_02,pedestrian,-4.50,0.80,1.50,0.00,pedestrian crossing,pedestrian crossing conflict
+401.5,18:40:00,car_04,car,-2.50,6.00,0.00,-8.00,southbound through,pedestrian crossing conflict
+401.5,18:40:00,ped_02,pedestrian,-3.75,0.80,1.50,0.00,pedestrian crossing,pedestrian crossing conflict
+402.0,18:40:00,car_04,car,-2.50,2.00,0.00,-8.00,southbound through,pedestrian crossing conflict
+402.0,18:40:00,ped_02,pedestrian,-3.00,0.80,1.50,0.00,pedestrian crossing,pedestrian crossing conflict
+402.5,18:40:00,car_04,car,-2.50,-2.00,0.00,-8.00,southbound through,pedestrian crossing conflict
+402.5,18:40:00,ped_02,pedestrian,-2.25,0.80,1.50,0.00,pedestrian crossing,pedestrian crossing conflict
+403.0,18:40:00,car_04,car,-2.50,-6.00,0.00,-8.00,southbound through,pedestrian crossing conflict
+403.0,18:40:00,ped_02,pedestrian,-1.50,0.80,1.50,0.00,pedestrian crossing,pedestrian crossing conflict
+403.5,18:40:00,car_04,car,-2.50,-10.00,0.00,-8.00,southbound through,pedestrian crossing conflict
+403.5,18:40:00,ped_02,pedestrian,-0.75,0.80,1.50,0.00,pedestrian crossing,pedestrian crossing conflict
+404.0,18:40:00,car_04,car,-2.50,-14.00,0.00,-8.00,southbound through,pedestrian crossing conflict
+404.0,18:40:00,ped_02,pedestrian,0.00,0.80,1.50,0.00,pedestrian crossing,pedestrian crossing conflict
+404.5,18:40:00,car_04,car,-2.50,-18.00,0.00,-8.00,southbound through,pedestrian crossing conflict
+404.5,18:40:00,ped_02,pedestrian,0.75,0.80,1.50,0.00,pedestrian crossing,pedestrian crossing conflict
+405.0,18:40:00,car_04,car,-2.50,-22.00,0.00,-8.00,southbound through,pedestrian crossing conflict
+405.0,18:40:00,ped_02,pedestrian,1.50,0.80,1.50,0.00,pedestrian crossing,pedestrian crossing conflict
+405.5,18:40:00,ped_02,pedestrian,2.25,0.80,1.50,0.00,pedestrian crossing,pedestrian crossing conflict
+406.0,18:40:00,ped_02,pedestrian,3.00,0.80,1.50,0.00,pedestrian crossing,pedestrian crossing conflict
+500.0,21:15:00,bike_03,two-wheeler,-18.00,3.40,12.00,0.00,eastbound through,safe crossing
+500.0,21:15:00,truck_01,truck,4.50,-20.00,0.00,7.50,northbound through,safe crossing
+500.5,21:15:00,bike_03,two-wheeler,-12.00,3.40,12.00,0.00,eastbound through,safe crossing
+500.5,21:15:00,truck_01,truck,4.50,-16.25,0.00,7.50,northbound through,safe crossing
+501.0,21:15:00,bike_03,two-wheeler,-6.00,3.40,12.00,0.00,eastbound through,safe crossing
+501.0,21:15:00,truck_01,truck,4.50,-12.50,0.00,7.50,northbound through,safe crossing
+501.5,21:15:00,bike_03,two-wheeler,0.00,3.40,12.00,0.00,eastbound through,safe crossing
+501.5,21:15:00,truck_01,truck,4.50,-8.75,0.00,7.50,northbound through,safe crossing
+502.0,21:15:00,bike_03,two-wheeler,6.00,3.40,12.00,0.00,eastbound through,safe crossing
+502.0,21:15:00,truck_01,truck,4.50,-5.00,0.00,7.50,northbound through,safe crossing
+502.5,21:15:00,bike_03,two-wheeler,12.00,3.40,12.00,0.00,eastbound through,safe crossing
+502.5,21:15:00,truck_01,truck,4.50,-1.25,0.00,7.50,northbound through,safe crossing
+503.0,21:15:00,bike_03,two-wheeler,18.00,3.40,12.00,0.00,eastbound through,safe crossing
+503.0,21:15:00,truck_01,truck,4.50,2.50,0.00,7.50,northbound through,safe crossing
+503.5,21:15:00,bike_03,two-wheeler,24.00,3.40,12.00,0.00,eastbound through,safe crossing
+503.5,21:15:00,truck_01,truck,4.50,6.25,0.00,7.50,northbound through,safe crossing
+504.0,21:15:00,bike_03,two-wheeler,30.00,3.40,12.00,0.00,eastbound through,safe crossing
+504.0,21:15:00,truck_01,truck,4.50,10.00,0.00,7.50,northbound through,safe crossing
+504.5,21:15:00,bike_03,two-wheeler,36.00,3.40,12.00,0.00,eastbound through,safe crossing
+504.5,21:15:00,truck_01,truck,4.50,13.75,0.00,7.50,northbound through,safe crossing
+505.0,21:15:00,truck_01,truck,4.50,17.50,0.00,7.50,northbound through,safe crossing
+505.5,21:15:00,truck_01,truck,4.50,21.25,0.00,7.50,northbound through,safe crossing
+506.0,21:15:00,truck_01,truck,4.50,25.00,0.00,7.50,northbound through,safe crossing
+600.0,13:10:00,bike_04,two-wheeler,0.00,-24.00,0.00,6.00,northbound through,safe crossing
+600.0,13:10:00,car_05,car,-18.00,0.00,9.00,0.00,eastbound through,safe crossing
+600.5,13:10:00,bike_04,two-wheeler,0.00,-21.00,0.00,6.00,northbound through,safe crossing
+600.5,13:10:00,car_05,car,-13.50,0.00,9.00,0.00,eastbound through,safe crossing
+601.0,13:10:00,bike_04,two-wheeler,0.00,-18.00,0.00,6.00,northbound through,safe crossing
+601.0,13:10:00,car_05,car,-9.00,0.00,9.00,0.00,eastbound through,safe crossing
+601.5,13:10:00,bike_04,two-wheeler,0.00,-15.00,0.00,6.00,northbound through,safe crossing
+601.5,13:10:00,car_05,car,-4.50,0.00,9.00,0.00,eastbound through,safe crossing
+602.0,13:10:00,bike_04,two-wheeler,0.00,-12.00,0.00,6.00,northbound through,safe crossing
+602.0,13:10:00,car_05,car,0.00,0.00,9.00,0.00,eastbound through,safe crossing
+602.5,13:10:00,bike_04,two-wheeler,0.00,-9.00,0.00,6.00,northbound through,safe crossing
+602.5,13:10:00,car_05,car,4.50,0.00,9.00,0.00,eastbound through,safe crossing
+603.0,13:10:00,bike_04,two-wheeler,0.00,-6.00,0.00,6.00,northbound through,safe crossing
+603.0,13:10:00,car_05,car,9.00,0.00,9.00,0.00,eastbound through,safe crossing
+603.5,13:10:00,bike_04,two-wheeler,0.00,-3.00,0.00,6.00,northbound through,safe crossing
+603.5,13:10:00,car_05,car,13.50,0.00,9.00,0.00,eastbound through,safe crossing
+604.0,13:10:00,bike_04,two-wheeler,0.00,0.00,0.00,6.00,northbound through,safe crossing
+604.0,13:10:00,car_05,car,18.00,0.00,9.00,0.00,eastbound through,safe crossing
+604.5,13:10:00,bike_04,two-wheeler,0.00,3.00,0.00,6.00,northbound through,safe crossing
+604.5,13:10:00,car_05,car,22.50,0.00,9.00,0.00,eastbound through,safe crossing
+605.0,13:10:00,bike_04,two-wheeler,0.00,6.00,0.00,6.00,northbound through,safe crossing

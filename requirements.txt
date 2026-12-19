@@ -1,0 +1,4 @@
+matplotlib>=3.5
+# Optional video mode only. Install separately if needed:
+# ultralytics
+# opencv-python

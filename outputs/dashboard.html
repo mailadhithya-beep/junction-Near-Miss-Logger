@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Junction near-miss logger dashboard</title>
+<style>
+body { font-family: Arial, sans-serif; margin: 2rem; color: #1c2733; }
+table { border-collapse: collapse; margin: 1rem 0 2rem; min-width: 420px; }
+th, td { border: 1px solid #c8d2dc; padding: 0.45rem 0.7rem; text-align: left; }
+th { background: #eef3f8; }
+.note { background: #fff7e6; border: 1px solid #e5c07b; padding: 0.8rem; max-width: 900px; }
+img { max-width: 100%; border: 1px solid #c8d2dc; }
+</style>
+</head>
+<body>
+<h1>Junction near-miss logger</h1>
+<p class="note">Demo output from synthetic_trajectories.csv. Synthetic trajectories only.
+Synthetic input is not YOLO detection and not field validation. These counts
+are not field results and must not be presented as measured road safety outcomes.</p>
+<h2>Why this is not ordinary surveillance</h2>
+<p>Normal surveillance records or counts traffic. This system analyses
+interactions between road users, finds where their paths conflict, and
+aggregates those conflicts by movement pair and time of day so a road
+authority can act on a specific movement.</p>
+<h2>How a crossing conflict is decided</h2>
+<p>Proximity alone is not a near-miss. The detector predicts where the two
+paths cross, when each road user would reach that conflict point, and the
+difference between those arrival times. A small arrival-time difference,
+reported as a post-encroachment time style measure, plus small
+time-to-collision and small predicted minimum distance, makes a
+near-miss. A safe crossing reaches the same point at clearly different
+times and is rejected. Parallel movement has no shared conflict point
+and is rejected.</p>
+<h2>Implemented, partial and future work</h2>
+<table>
+<tr><th>Status</th><th>Item</th></tr>
+<tr><td>Implemented now</td><td>Synthetic trajectory input, pairwise TTC, conflict point and arrival-time difference calculation, event grouping, CSV log, heatmap and this dashboard.</td></tr>
+<tr><td>Partially implemented</td><td>Optional YOLO video mode code. It needs user-supplied weights and camera calibration and has not been validated on real junction footage.</td></tr>
+<tr><td>Future work</td><td>Real junction video, homography calibration, class-wise detection checks for two-wheelers and pedestrians, occlusion handling, threshold validation against manual review, and a field pilot with a road authority.</td></tr>
+</table>
+<h2>Validation metrics for a pilot</h2>
+<ul>
+<li>Verified near-miss detection rate against manual review of the same video.</li>
+<li>False-positive rate, plus precision and recall of the event log.</li>
+<li>Hotspot agreement between near-miss locations and available crash records.</li>
+<li>Review time per hour of video and per event.</li>
+<li>Conflict rate by movement before and after a junction intervention, over matched hours.</li>
+</ul>
+<h2>Deployment and privacy</h2>
+<p>Owner: the municipal traffic engineering department or traffic police
+engineering cell for the junction. The owner approves installation, the
+installer mounts and calibrates the camera, the owner maintains power and
+mounting, an engineer reviews the dashboard, and the same authority acts
+on the findings. Processing stays local on the edge device. Raw video is
+not stored unless needed for short validation, event metadata is
+anonymised, and deployment needs permission and clear signage.</p>
+<p><strong>Total near-miss events:</strong> 4</p>
+<h2>Heatmap</h2>
+<img src="near_miss_heatmap.png" alt="Near-miss heatmap by hour and movement pair">
+<h2>Severity</h2>
+<table><tr><th>Severity</th><th>Count</th></tr><tr><td>high</td><td>3</td></tr><tr><td>medium</td><td>1</td></tr></table>
+<h2>Movement pairs</h2>
+<table><tr><th>Movement pair</th><th>Count</th></tr><tr><td>northbound through x eastbound through</td><td>1</td></tr><tr><td>westbound through x pedestrian crossing</td><td>1</td></tr><tr><td>right turn x westbound through</td><td>1</td></tr><tr><td>southbound through x pedestrian crossing</td><td>1</td></tr></table>
+<h2>Road users involved</h2>
+<table><tr><th>Road users</th><th>Count</th></tr><tr><td>two-wheeler + car</td><td>1</td></tr><tr><td>bus + pedestrian</td><td>1</td></tr><tr><td>auto-rickshaw + two-wheeler</td><td>1</td></tr><tr><td>car + pedestrian</td><td>1</td></tr></table>
+<h2>Event log</h2>
+<table>
+<tr><th>Clock time</th><th>Scenario</th><th>Tracks</th><th>Road users</th>
+<th>Movements</th><th>Conflict point (m)</th><th>Arrival A (s)</th>
+<th>Arrival B (s)</th><th>Arrival difference (s)</th><th>PET style (s)</th>
+<th>Min TTC (s)</th><th>Min distance (m)</th><th>Severity</th></tr>
+<tr><td>08:12:00</td><td>dangerous crossing</td><td>bike_01 + car_01</td><td>two-wheeler + car</td><td>northbound through x eastbound through</td><td>(0.40, 0.00)</td><td>2.00</td><td>2.04</td><td>0.04</td><td>0.04</td><td>0.03</td><td>0.27</td><td>high</td></tr><tr><td>08:47:00</td><td>pedestrian crossing conflict</td><td>bus_01 + ped_01</td><td>bus + pedestrian</td><td>westbound through x pedestrian crossing</td><td>(1.00, 2.50)</td><td>102.43</td><td>102.50</td><td>0.07</td><td>0.07</td><td>0.43</td><td>0.10</td><td>high</td></tr><tr><td>18:05:00</td><td>turning conflict</td><td>auto_01 + bike_02</td><td>auto-rickshaw + two-wheeler</td><td>right turn x westbound through</td><td>(-3.17, -0.50)</td><td>301.67</td><td>302.25</td><td>0.59</td><td>0.59</td><td>0.50</td><td>0.40</td><td>medium</td></tr><tr><td>18:40:00</td><td>pedestrian crossing conflict</td><td>car_04 + ped_02</td><td>car + pedestrian</td><td>southbound through x pedestrian crossing</td><td>(-2.50, 0.80)</td><td>402.15</td><td>402.33</td><td>0.18</td><td>0.18</td><td>0.16</td><td>0.27</td><td>high</td></tr>
+</table>
+</body>
+</html>
